@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  color-scheme: light;
+  background: #f6f3ec;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, #f9eee0 0%, #f6f3ec 45%),
+    radial-gradient(circle at 20% 10%, rgba(31, 93, 122, 0.08), transparent 55%),
+    radial-gradient(circle at 80% 10%, rgba(200, 107, 74, 0.12), transparent 50%);
+}
+
+#root {
+  min-height: 100svh;
+}

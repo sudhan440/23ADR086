@@ -1,0 +1,78 @@
+.app-shell {
+  padding: 40px 0 64px;
+}
+
+.hero-panel {
+  padding: 32px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(31, 93, 122, 0.12);
+  box-shadow: 0 20px 45px rgba(31, 93, 122, 0.12);
+  backdrop-filter: blur(6px);
+}
+
+.panel {
+  margin-top: 32px;
+  padding: 24px;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(31, 93, 122, 0.08);
+  box-shadow: 0 18px 35px rgba(28, 37, 44, 0.08);
+}
+
+.system-panel {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(31, 93, 122, 0.1);
+}
+
+.system-card {
+  flex: 1;
+  border-radius: 18px;
+  border-color: rgba(31, 93, 122, 0.16);
+  background: #fefcf7;
+}
+
+.demo-panel {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(31, 93, 122, 0.08);
+  box-shadow: 0 14px 28px rgba(28, 37, 44, 0.08);
+}
+
+.demo-card {
+  flex: 1;
+  border-radius: 18px;
+  border-color: rgba(31, 93, 122, 0.16);
+  background: #f7fbfc;
+}
+
+.notification-card {
+  border-radius: 18px;
+  border-color: rgba(31, 93, 122, 0.18);
+}
+
+.state-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 24px 0 48px;
+  }
+
+  .hero-panel,
+  .panel,
+  .system-panel,
+  .demo-panel {
+    padding: 20px;
+  }
+}
